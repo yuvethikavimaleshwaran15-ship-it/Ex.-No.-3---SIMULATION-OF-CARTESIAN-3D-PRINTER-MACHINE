@@ -60,8 +60,11 @@
 
 ## Output:
 
-### Name: 
-### Register Number:
+<img width="1507" height="952" alt="image" src="https://github.com/user-attachments/assets/bdc1a662-e016-4b40-9dc9-6172355a7537" />
+
+
+### Name: Yuvethika V
+### Register Number: 26016105
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
